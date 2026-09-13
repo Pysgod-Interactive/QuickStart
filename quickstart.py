@@ -127,6 +127,7 @@ def install_apps(apps_to_install):
 
 if __name__ == "__main__":
     print(BANNER)
+    print("The QuickStart service will close on July 4, 2027. To see more, please go to epictoolsonline.com.\n")
 
     catalog = load_catalog()
 
