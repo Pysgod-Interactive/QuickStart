@@ -18,6 +18,7 @@
     "LibreOffice": {"id": "TheDocumentFoundation.LibreOffice", "name": "LibreOffice"},
     "Thunderbird": {"id": "Mozilla.Thunderbird", "name": "Mozilla Thunderbird"},
 
+    "Klakk": {"id": "Klakk.Klakk", "name": "Klakk (3-day trial, then paid)"},
     "WinRAR": {"id": "RARLab.WinRAR", "name": "WinRAR"},
     "CCleaner": {"id": "Piriform.CCleaner", "name": "CCleaner"},
     "Everything": {"id": "voidtools.Everything", "name": "Everything"},
